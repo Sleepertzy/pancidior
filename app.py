@@ -124,7 +124,7 @@ lottie_chill = load_lottie_url("https://lottie.host/5a2b2b1d-9093-4e92-8877-28a2
 # ==========================================
 # 4. HEADER & DASHBOARD STATUS KONEKSI
 # ==========================================
-st.markdown('<div class="hero-title">Proyek Koneksi Jarak Jauh</div>', unsafe_allow_html=True)
+st.markdown('<div class="hero-title">Berawal dari Kabel</div>', unsafe_allow_html=True)
 st.markdown('<div class="sub-hero">Sistem Pengajuan Proposal Kemitraan Hati: <b>Yogyakarta ↔ Bandung</b></div>', unsafe_allow_html=True)
 
 col_m1, col_m2, col_m3 = st.columns(3)
@@ -194,7 +194,7 @@ with tab1:
 
 
         **🔋 Malas**
-        Malas melakukan sesuatu kalau tidak tertarik. Tapi meluangkan waktu untuk membuat ini adalah bukti bahwa **aku tertarik dan kamu berhasil menembus filter kemalasan ku**.
+        Malas melakukan sesuatu kalau tidak tertarik. Tapi meluangkan waktu untuk membuat ini adalah bukti bahwa **aku tertarik dan kamu berhasil menembus filter kemalasan ku** karena dari setiap perkataan mu, aku tahu bahwa kamu layak untuk diperjuangkan.
         """)
     with c2:    
         st.markdown("""
@@ -217,9 +217,9 @@ with tab1:
     with col_foto_dia:
         # Mengecek apakah file profil_dia.jpg atau profil_dia.png tersedia
         if os.path.exists("pancidior.jpg"):
-            st.image("pancidior.jpg", caption="mwehehe", use_container_width=True)
+            st.image("pancidior.jpg", caption="udah diganti yaaa", use_container_width=True)
         elif os.path.exists("pancidior.png"):
-            st.image("pancidior.png", caption="mwehehe", use_container_width=True)
+            st.image("pancidior.png", caption="udah diganti yaaa", use_container_width=True)
         else:
             st.info("📸 Letakkan file foto bernama `profil_dia.jpg` di folder yang sama dengan `app.py` agar fotonya muncul di sini.")
 
@@ -230,7 +230,7 @@ with tab1:
         * **NIM:** 607052400014
         * **Program Studi:** D3 Teknologi Telekomunikasi
         * **Perguruan Tinggi:** Universitas Telkom (Bandung)
-        * **Status Mahasiswa:** Aktif — 2026/2027 Ganjil (Masuk 16 September 2024)
+        * **Status Mahasiswa:** Aktif — 2026/2027 Ganjil (Masuk 15 September 2024)
         """)
 
     st.caption("Catatan Sistem: Sama-sama angkatan 2024, satu di bidang I N F O R M A T I K A dan satu di Teknologi Telekomunikasi. Secara arsitektur sistem, keduanya saling melengkapi. (sekali lagi, I N F O R M A T I K A )")
@@ -244,7 +244,7 @@ with tab2:
     st.subheader("Riwayat Routing")
     
     st.markdown("""
-    1. **Titik Awal (Algoritma Live TikTok):** Pertemuan yang sama sekali tidak disengaja di beranda *Live* TikTok.
+    1. **Titik Awal (Algoritma Live TikTok):** Pertemuan yang sama sekali tidak disengaja di beranda *Live* TikTok yang tujuan awalnya mencari kabel hdmi untuk menghubungkan perangkat.
     2. **Migrasi Jalur (Direct Message Instagram):** Berpindah frekuensi ke Instagram, mulai mengobrol lebih jauh, dan ternyata nyaman.
     3. **Tahap Uji Kelayakan (Aplikasi Ini):** Memenuhi tantangan darimu untuk memperkenalkan diri dan mengajukan lamaran secara resmi.
     """)
@@ -312,7 +312,7 @@ with tab3:
     st.write("""
     Sebagai orang yang cenderung malas melakukan sesuatu kalau tidak benar-benar tertarik, 
     keputusan untuk mengenalmu lebih jauh adalah pengecualian yang diambil secara sadar. 
-    Obrolan kita mengalir begitu saja tanpa perlu dibuat-buat, dan ingin melangkah lebih serius dari sekadar teman *chat* di Instagram.
+    Obrolan kita mengalir begitu saja tanpa perlu dibuat-buat, dan ingin melangkah lebih serius dari sekadar teman *chat* di Instagram menjadi teman hidup.
     """)
     st.markdown('</div>', unsafe_allow_html=True)
 
